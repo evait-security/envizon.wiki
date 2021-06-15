@@ -8,3 +8,10 @@ docker-compose up -d
 ```
 
 With version 5 the backup and restore process was completely rewritten to be more stable, so please make sure you are familiar with the new functions: https://github.com/evait-security/envizon/wiki/Usage#backup--restore
+
+Simply stay up to date without wiping any data
+
+```zsh
+docker-compose pull envizon
+docker-compose up --force-recreate -d envizon
+```
