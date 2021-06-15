@@ -1,4 +1,4 @@
-We highly recommend using the latest version of envizon. The tool is designed to be a single instance for every project (no multiple workspaces) - so simply use the new version for your next project and enjoy. However, if you want to upgrade an existing instance, you can just pull the latest images from docker hub and recreate the containers. 
+We highly recommend using the latest version of envizon. The tool is designed to be a single instance for every project (no multiple workspaces) - so simply use the new version (`docker-compose pull`) for your next project and enjoy. However, if you want to upgrade an existing instance, you can just pull the latest images from docker hub and recreate the containers. 
 
 **This action might break the database, so be sure that you have a solid backup of your important data.**
 
