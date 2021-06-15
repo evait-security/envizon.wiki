@@ -1,7 +1,7 @@
 To avoid compatibility and dependency issues, and to make it easy to set up, we use Docker. You can build your own images or use prebuilt ones from Docker Hub.
 
 # Prebuild docker images
-Use the `docker-compose.yml` from the `docker/envizon_prod` directory and run it with `docker-compose up`.
+Use the `docker-compose.yml` from the `docker/envizon_prod` directory and run it with `docker-compose up -d`.
 
 The Docker image will be pulled from `evait/envizon`.
 
