@@ -1,6 +1,9 @@
 RESTful API ?!
 + Currently not. We will work on it. Maybe.
 
+What about multiple users and workspaces / projects?
++ envizon was designed with a single project and single password usage. Some collaboration features were added in order to support working with multiple sessions. The backup and restore process were also improved and should help you with organizing multiple projects without depending on containers.
+
 Which browsers are supported?
 + Latest Chrome / Chromium / Inox & Firefox / Waterfox / Librewolf.
 
