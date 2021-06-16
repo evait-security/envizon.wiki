@@ -36,6 +36,9 @@ scanme.nmap.org
 
 The group interface is the heart of envizon. You can select, group, order, quick search, global search, move, copy, delete and view your clients. The left side represents the group list. If you click on a group you will get a detailed view in the center of the page with the group content. Each client in a group has a link. By clicking on the IP address you will get a more detailed view on the right side with all attributes, labels, ports and nmap output. The group buttons are not tooltipped anymore so try to explore yourself all group actions ;)
 
+## Quick actions
+In commit https://github.com/evait-security/envizon/commit/3d65e213e6565616ffd7591b4ad0e529dfe15dda we introduce some functions which are accessable via common keyboard shortcuts. Visit the shortcut table below to get more details.
+
 # Global search
 In this section you can search for nearly anything in the database related to clients and combine each search parameter with 'AND', 'OR' & 'NOT'.
 
@@ -104,3 +107,13 @@ docker-compose restart envizon
 
 **NOTE:** This will overwrite any data in your current project, including all stored images!
 An additional backup of the previous PostgreSQL will be created and placed in the db subfolder in your envizon container at this point.
+
+# Shortcuts
+
+Shortcut | Page | Function
+--- | --- | ---
+CTRL + s | /reports | trigger the save button
+CTRL + v | /reports | insert the image in your clipboard in the input field (ofc. you can directly use CTRL + s)
+CTRL + f | /groups | opens a quick search table with all not archived clients that are searchable. With a click on the ip address the client will show up in the single client view 
+CTRL + a | /groups | select all clients that are visible in the current selected group
+CTRL + s | /groups | trigger the download all selected clients function similar to the button with the "wget" label
