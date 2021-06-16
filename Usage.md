@@ -37,7 +37,7 @@ scanme.nmap.org
 The group interface is the heart of envizon. You can select, group, order, quick search, global search, move, copy, delete and view your clients. The left side represents the group list. If you click on a group you will get a detailed view in the center of the page with the group content. Each client in a group has a link. By clicking on the IP address you will get a more detailed view on the right side with all attributes, labels, ports and nmap output. The group buttons are not tooltipped anymore so try to explore yourself all group actions ;)
 
 ## Quick actions
-In commit https://github.com/evait-security/envizon/commit/3d65e213e6565616ffd7591b4ad0e529dfe15dda we introduce some functions which are accessable via common keyboard shortcuts. Visit the shortcut table below to get more details.
+In commit https://github.com/evait-security/envizon/commit/3d65e213e6565616ffd7591b4ad0e529dfe15dda we introduce some functions which are accessable via common keyboard shortcuts. Visit the shortcut table below to get more details. https://github.com/evait-security/envizon/wiki/Usage#shortcuts
 
 # Global search
 In this section you can search for nearly anything in the database related to clients and combine each search parameter with 'AND', 'OR' & 'NOT'.
