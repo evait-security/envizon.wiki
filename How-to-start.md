@@ -12,6 +12,8 @@ If you want to provide your own SSL-certificates, modify the `docker-compose.yml
 **For the lazy ones**
 
 ```zsh
+mkdir envizon
+cd envizon
 wget https://raw.githubusercontent.com/evait-security/envizon/master/docker/envizon_prod/docker-compose.yml
 echo SECRET_KEY_BASE="$(echo $(openssl rand -hex 64) | tr -d '\n')" > .envizon_secret.env
 sudo docker-compose up -d
