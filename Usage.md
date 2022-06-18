@@ -112,7 +112,7 @@ An additional backup of the previous PostgreSQL will be created and placed in th
 
 Shortcut | Page | Function
 --- | --- | ---
-CTRL + s | /reports | trigger the save button
+CTRL + s | /reports | trigger the closest save button (calculated from the current focus)
 CTRL + v | /reports | insert the image in your clipboard directly into the input field (ofc. you can directly use CTRL + s)
 CTRL + f | /groups | opens a quick search table with all not archived clients that are searchable. With a click on the ip address the client will show up in the single client view 
 CTRL + a | /groups | select all clients that are visible in the current selected group
